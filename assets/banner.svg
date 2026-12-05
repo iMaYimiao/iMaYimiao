@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="马一喵 MaYimiao — 跨境投资与财富顾问 · AI Agent 实践者">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FAFAF9"/>
+      <stop offset="0.55" stop-color="#F6F1E9"/>
+      <stop offset="1" stop-color="#FAF6EF"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#E87E28"/>
+      <stop offset="1" stop-color="#F2A65A"/>
+    </linearGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1.2" cy="1.2" r="1.1" fill="#E87E28" opacity="0.13"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="320" fill="url(#bg)"/>
+  <rect width="1200" height="320" fill="url(#dots)"/>
+
+  <!-- 右侧装饰 -->
+  <circle cx="1050" cy="80" r="180" fill="#E87E28" opacity="0.045"/>
+  <circle cx="1110" cy="250" r="120" fill="#E87E28" opacity="0.06"/>
+  <circle cx="1010" cy="270" r="70" fill="none" stroke="#E87E28" stroke-opacity="0.18" stroke-width="1"/>
+
+  <!-- 金色竖线 -->
+  <rect x="72" y="86" width="3" height="148" rx="1.5" fill="url(#gold)"/>
+
+  <text x="104" y="140" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC','Microsoft YaHei',sans-serif"
+        font-size="62" font-weight="700" fill="#0C0A09" letter-spacing="2">马一喵</text>
+  <text x="108" y="184" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif"
+        font-size="26" font-weight="500" fill="#8A837C" letter-spacing="6">MAYIMIAO</text>
+
+  <text x="106" y="228" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC','Microsoft YaHei',sans-serif"
+        font-size="18" fill="#5C554F">跨境投资与财富顾问 · AI Agent / 自动化工作流实践者</text>
+
+  <text x="106" y="268" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif"
+        font-size="13" fill="#A39A92" letter-spacing="3">MAYIMIAO.COM</text>
+
+  <!-- 右上角标签 -->
+  <g transform="translate(948,64)">
+    <rect width="196" height="40" rx="20" fill="#FFFFFF" stroke="#E87E28" stroke-opacity="0.35"/>
+    <circle cx="22" cy="20" r="5" fill="#E87E28"/>
+    <text x="38" y="26" font-family="'PingFang SC','Noto Sans SC',sans-serif" font-size="14" fill="#8A5A1E">把判断做成工具</text>
+  </g>
+</svg>
