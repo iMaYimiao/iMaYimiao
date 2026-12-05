@@ -18,7 +18,7 @@
 
 **[一键发布助手 pushpublic](https://github.com/iMaYimiao/pushpublic)** — 半自动把视频分发到小红书 / 抖音 / 视频号 / B站 / YouTube / X：自动上传、填标题正文话题、传封面，**发布按钮永远留给人点**。附带评论与数据回环。
 
-**期权机会扫描器** — 把「卖 Put」翻译成「卖保险」：一眼看到接货价 / 出险概率 / 年化 / 占用资金。→ [mayimiao.com/options](https://mayimiao.com/options)
+**[期权机会扫描器](https://github.com/iMaYimiao/options-scanner-app)** — 把「卖 Put」翻译成「卖保险」：一眼看到接货价 / 出险概率 / 年化 / 占用资金。四种策略、到期情景测算、风险评级。
 
 **[个人站点](https://github.com/iMaYimiao/mayimiao-site)** — 跨境投资顾问内容：账户、税务、移居与期权工具。→ [mayimiao.com](https://mayimiao.com)
 
