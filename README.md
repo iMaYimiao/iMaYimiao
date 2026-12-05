@@ -20,7 +20,7 @@
 
 **期权机会扫描器** — 把「卖 Put」翻译成「卖保险」：一眼看到接货价 / 出险概率 / 年化 / 占用资金。→ [mayimiao.com/options](https://mayimiao.com/options)
 
-**个人站点** — 跨境投资顾问内容：账户、税务、移居与期权工具。→ [mayimiao.com](https://mayimiao.com)
+**[个人站点](https://github.com/iMaYimiao/mayimiao-site)** — 跨境投资顾问内容：账户、税务、移居与期权工具。→ [mayimiao.com](https://mayimiao.com)
 
 ---
 
